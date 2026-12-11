@@ -1,0 +1,1418 @@
+
+<!DOCTYPE html>
+<html lang="tr" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shine Beauty | Güzellik Merkezi</title>
+    <meta name="description" content="Shine Beauty Güzellik Merkezi: cilt bakımı, vücut bakımı, profesyonel makyaj ve saç tasarım. Online randevu alın.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪷</text></svg>">
+
+    <!-- CSS dosyamız -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="acilis" id="acilis">
+    <div class="acilis-icerik">
+        <span class="acilis-ikon">🪷</span>
+        <span class="acilis-yazi">Shine Beauty</span>
+    </div>
+</div>
+    <div class="kampanya" id="kampanya">
+    🎉 Yeni müşterilere ilk bakımda %20 indirim!
+    <a href="#randevu">Hemen Randevu Al</a>
+    <button type="button" class="kampanya-kapat" id="kampanya-kapat" aria-label="Kapat">✕</button>
+</div>
+
+    <!-- ÜST MENÜ -->
+    <header>
+        <nav class="navbar">
+           <a href="#anasayfa" class="logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 100" role="img" aria-label="Shine Beauty logosu" class="logo-svg">
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#b45db4" stroke-width="3"/>
+  <path d="M50 70 C30 74 18 66 16 56 C28 54 42 60 50 70 Z" fill="#d9a3d9"/>
+  <path d="M50 70 C70 74 82 66 84 56 C72 54 58 60 50 70 Z" fill="#d9a3d9"/>
+  <path d="M50 70 C34 68 26 56 28 44 C40 46 48 56 50 70 Z" fill="#c77bc7"/>
+  <path d="M50 70 C66 68 74 56 72 44 C60 46 52 56 50 70 Z" fill="#c77bc7"/>
+  <path d="M50 30 C60 42 60 60 50 70 C40 60 40 42 50 30 Z" fill="#b45db4"/>
+  <path d="M76 14 Q77 22 85 23 Q77 24 76 32 Q75 24 67 23 Q75 22 76 14 Z" fill="#4b304b"/>
+  <text x="112" y="66" font-family="'Dancing Script', cursive" font-size="48" font-weight="700" fill="#4b304b" textLength="245" lengthAdjust="spacingAndGlyphs">Shine Beauty</text>
+</svg>
+</a>
+
+            <ul class="menu">
+                <li><a href="#anasayfa">Anasayfa</a></li>
+                <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#sss">SSS</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="#ekip">Ekibimiz</a></li>
+            </ul>
+
+            <a href="#randevu" class="randevu-btn">Randevu Al</a>
+            <button type="button" id="mod-btn" class="mod-btn" aria-label="Koyu modu aç veya kapat">🌙</button>
+            <div class="dil-secici" role="group" aria-label="Dil seçimi">
+    <button type="button" class="dil-btn aktif" data-dil="tr">TR</button>
+    <button type="button" class="dil-btn" data-dil="en">ENG</button>
+</div>
+            <button type="button" id="hamburger" class="hamburger" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+    <span></span><span></span><span></span>
+</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- KARŞILAMA ALANI -->
+        <section id="anasayfa" class="hero">
+
+            <div class="hero-yazi">
+    
+    <span class="acik-rozet" data-dinamik></span>
+    <h1>Güzelliğinizi ve Zarafetinizi Keşfedin</h1>
+
+    <p>
+        Profesyonel dokunuşlar ve lüks bakım deneyimi ile
+        kendinizi yeniden tanıyın.
+    </p>
+
+    <p class="hero-alt-yazi">
+        Cilt bakımından makyaja, vücut bakımından saç tasarıma kadar
+        ihtiyacınız olan her şeyi tek çatı altında, size özel
+        hazırlanan uygulamalarla sunuyoruz.
+    </p>
+
+    <ul class="hero-ozellikler">
+        <li>✔ Uzman ekip</li>
+        <li>✔ Kişiye özel bakım</li>
+        <li>✔ Hijyenik ortam</li>
+    </ul>
+
+    <div class="hero-butonlar">
+        <a href="#randevu" class="buton">Randevu Al</a>
+        <a href="#hizmetler" class="buton buton-acik">Hizmetlerimiz</a>
+    </div>
+</div>
+
+         <figure class="hero-gorsel">
+    <img src="./images/guzellik.webp" alt="Profesyonel cilt bakımı uygulaması">
+</figure>
+
+        </section>
+<!-- NEDEN BİZ -->
+<section id="neden-biz" class="neden">
+    <h2>Neden Shine Beauty?</h2>
+
+    <div class="neden-kartlari">
+        <article class="ozellik">
+            <span class="ozellik-ikon">✨</span>
+            <h3>Uzman Ekip</h3>
+            <p>Alanında deneyimli ve eğitimli uzmanlarla çalışıyoruz.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">🧼</span>
+            <h3>Hijyenik Ortam</h3>
+            <p>Her uygulamada tek kullanımlık ve sterilize ürünler kullanılır.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">💆</span>
+            <h3>Kişiye Özel Bakım</h3>
+            <p>Cilt ve ihtiyaç analizine göre size özel uygulama planlanır.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">💜</span>
+            <h3>500+ Mutlu Müşteri</h3>
+            <p>5 yılı aşkın deneyimle memnuniyeti ön planda tutuyoruz.</p>
+        </article>
+    </div>
+</section>
+        <!-- HİZMETLERİMİZ -->
+        <section id="hizmetler" class="hizmetler">
+
+            <h2>Özel Bakım Hizmetlerimiz</h2>
+
+            <div class="filtreler">
+                <button type="button" data-filtre="hepsi">Tümü</button>
+                <button type="button" data-filtre="cilt">Cilt Bakım</button>
+                <button type="button" data-filtre="vucut">Vücut Bakım</button>
+                <button type="button" data-filtre="makyaj">Makyaj</button>
+                <button type="button" data-filtre="sac">Saç Tasarım</button> 
+            </div>
+
+            <div class="hizmet-kartlari">
+
+                <article class="kart" data-grup="cilt">
+                    <span class="kart-ikon">🧖‍♀️</span>
+    <h3>Cilt Bakımı</h3>
+    <p>Cildinize özel profesyonel bakım uygulamaları.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 60 dakika</p>
+        <p>Uzman ekibimiz önce cilt tipinizi analiz eder. Ardından temizleme, peeling, maske ve nemlendirme adımlarıyla cildinize uygun bir bakım uygular.</p>
+        <p><strong>Kimler için uygun:</strong> Kuru, yağlı, karma ve hassas cilt tipleri.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+          <ul class="fiyat-listesi">
+    <li><span>Klasik Cilt Bakımı</span><span>800 ₺</span></li>
+    <li><span>Hydrafacial</span><span>1.500 ₺</span></li>
+    <li><span>Leke Bakımı</span><span>1.200 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="vucut">
+    <span class="kart-ikon">💆‍♀️</span>
+    <h3>Vücut Bakımı</h3>
+    <p>Yenilenmek ve kendinizi iyi hissetmek için özel bakımlar.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 45-90 dakika</p>
+        <p>Vücut peelingi, masaj ve nemlendirici bakım adımlarını içerir. Hem rahatlamanıza hem de cildinizin yenilenmesine yardımcı olur.</p>
+        <p><strong>Kimler için uygun:</strong> Yorgunluktan kurtulmak ve cildini yenilemek isteyen herkes.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+         <ul class="fiyat-listesi">
+    <li><span>Rahatlatıcı Masaj (45 dk)</span><span>900 ₺</span></li>
+    <li><span>Vücut Peelingi</span><span>700 ₺</span></li>
+    <li><span>Bölgesel İnceltme</span><span>1.000 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="makyaj">
+    <span class="kart-ikon">💄</span>
+    <h3>Profesyonel Makyaj</h3>
+    <p>Özel günleriniz için profesyonel makyaj hizmeti.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 60 dakika</p>
+        <p>Düğün, nişan, mezuniyet ve davet gibi özel günler için yüz hatlarınıza ve kıyafetinize uygun makyaj yapılır.</p>
+        <p><strong>İpucu:</strong> Özel günlerde en az 1 hafta önceden randevu almanızı öneririz.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+        <ul class="fiyat-listesi">
+    <li><span>Günlük Makyaj</span><span>600 ₺</span></li>
+    <li><span>Gelin Makyajı</span><span>2.500 ₺</span></li>
+    <li><span>Nişan / Davet Makyajı</span><span>1.200 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="sac">
+    <span class="kart-ikon">💇‍♀️</span>
+    <h3>Saç Tasarım</h3>
+    <p>Tarzınıza uygun profesyonel saç şekillendirme hizmeti.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 45-120 dakika</p>
+        <p>Saç kesimi, fön, topuz ve özel gün saç tasarımları sunulur. Yüz şeklinize ve tarzınıza uygun model birlikte seçilir.</p>
+        <p><strong>Kimler için uygun:</strong> Saçına yeni bir görünüm vermek isteyen herkes.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+         <ul class="fiyat-listesi">
+    <li><span>Fön</span><span>400 ₺</span></li>
+    <li><span>Saç Kesimi</span><span>500 ₺</span></li>
+    <li><span>Topuz / Özel Gün Saçı</span><span>1.000 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+            </div>
+        </section>
+
+        <!-- HAKKIMIZDA -->
+        <section id="hakkimizda" class="hakkimizda">
+
+            <div class="hakkimizda-yazi">
+                <h2>Hakkımızda</h2>
+
+                <p>
+                    Shine Beauty, güzellik ve bakım alanında profesyonel
+                    hizmetler sunarak kendinizi özel ve iyi hissetmenizi
+                    amaçlayan bir güzellik merkezidir.
+                </p>
+
+                <p>
+                    Güzelliğinizi ön plana çıkarmak için kaliteli ve
+                    profesyonel hizmet sunuyoruz.
+                </p>
+
+                <a href="#iletisim" class="buton">Daha Fazla Bilgi</a>
+            </div>
+
+        </section>
+        <!-- FİYAT HESAPLAYICI -->
+<section id="hesaplayici" class="hesaplayici">
+    <h2>Fiyat Hesaplayıcı</h2>
+    <p class="bolum-aciklama">İstediğiniz hizmetleri seçin, toplam tutarı anında görün. 2 hizmette %10, 3 ve üzeri hizmette %15 paket indirimi!</p>
+
+    <div class="hes-kutu">
+        <div class="hes-listeler">
+            <div class="hes-grup">
+                <h3>Cilt Bakımı</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="800"><span>Klasik Cilt Bakımı</span><b>800 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1500"><span>Hydrafacial</span><b>1.500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1200"><span>Leke Bakımı</span><b>1.200 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Vücut Bakımı</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="900"><span>Rahatlatıcı Masaj (45 dk)</span><b>900 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="700"><span>Vücut Peelingi</span><b>700 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1000"><span>Bölgesel İnceltme</span><b>1.000 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Profesyonel Makyaj</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="600"><span>Günlük Makyaj</span><b>600 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="2500"><span>Gelin Makyajı</span><b>2.500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1200"><span>Nişan / Davet Makyajı</span><b>1.200 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Saç Tasarım</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="400"><span>Fön</span><b>400 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="500"><span>Saç Kesimi</span><b>500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1000"><span>Topuz / Özel Gün Saçı</span><b>1.000 ₺</b></label>
+            </div>
+        </div>
+
+        <div class="hes-ozet" id="hes-ozet" data-dinamik></div>
+    </div>
+</section>
+
+<!-- CİLT TİPİ TESTİ -->
+<section id="test" class="test">
+    <h2>Cilt Tipini Keşfet</h2>
+    <p class="bolum-aciklama">Birkaç soruyu yanıtlayın, size uygun bakımı önerelim.</p>
+
+    <div class="test-kutu">
+        <div class="test-ilerleme"><div id="test-cubuk"></div></div>
+        <div id="test-icerik" data-dinamik></div>
+    </div>
+</section>
+
+                <!-- MÜŞTERİ YORUMLARI -->
+        <section id="yorumlar" class="yorumlar">
+
+            <h2>Müşterilerimiz Ne Diyor?</h2>
+
+           <div class="yorum-slider">
+    <button type="button" class="slider-ok sol" id="yorum-geri" aria-label="Önceki yorum">‹</button>
+
+    <div class="yorum-kartlari" id="yorum-kartlari">
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Cilt bakımından çok memnun kaldım. Ekip hem ilgili hem de çok profesyonel. Kesinlikle tekrar geleceğim.</p>
+            <span class="yorum-isim">Ayşe K.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Düğünüm için makyaj yaptırdım, tam istediğim gibi oldu. Gün boyu hiç bozulmadı.</p>
+            <span class="yorum-isim">Elif D.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 4 yıldız">★★★★☆</div>
+            <p>Ortam çok temiz ve rahat. Vücut bakımından sonra kendimi çok yenilenmiş hissettim.</p>
+            <span class="yorum-isim">Zeynep A.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Saç tasarımı harikaydı, tam hayal ettiğim modeli yaptılar. Çok memnun kaldım.</p>
+            <span class="yorum-isim">Merve S.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Randevu almak çok kolay, ekip güler yüzlü ve işini titizlikle yapıyor.</p>
+            <span class="yorum-isim">Selin T.</span>
+        </article>
+
+    </div>
+
+    <button type="button" class="slider-ok sag" id="yorum-ileri" aria-label="Sonraki yorum">›</button>
+</div>
+        </section>
+        <!-- EKİBİMİZ -->
+<section id="ekip" class="ekip">
+    <h2>Uzman Ekibimiz</h2>
+
+    <div class="ekip-kartlari">
+        <article class="uzman">
+            <div class="uzman-avatar">AK</div>
+            <h3>Ayşe Kaya</h3>
+            <p class="uzman-unvan">Cilt Bakım Uzmanı</p>
+            <p>8 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">EY</div>
+            <h3>Elif Yıldız</h3>
+            <p class="uzman-unvan">Makyaj Sanatçısı</p>
+            <p>6 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">MD</div>
+            <h3>Mert Demir</h3>
+            <p class="uzman-unvan">Saç Tasarım Uzmanı</p>
+            <p>10 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">ZA</div>
+            <h3>Zeynep Aksoy</h3>
+            <p class="uzman-unvan">Vücut Bakım Terapisti</p>
+            <p>5 yıllık deneyim</p>
+        </article>
+    </div>
+</section>
+
+<!-- BAKIM İPUÇLARI -->
+<section id="ipuclari" class="ipuclari">
+    <h2>Bakım İpuçları</h2>
+
+    <div class="ipucu-kartlari">
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">🧴</span>
+            <h3>Cilt Bakımında 5 Altın Kural</h3>
+            <p>Sağlıklı bir cilt için günlük alışkanlıklar, bakımlar kadar önemlidir.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Yüzünüzü sabah ve akşam nazikçe temizleyin.</li>
+                    <li>Cilt tipinize uygun nemlendirici kullanın.</li>
+                    <li>Her gün güneş kremi sürün.</li>
+                    <li>Bol su için ve düzenli uyuyun.</li>
+                    <li>Makyajla yatmayın.</li>
+                </ol>
+            </details>
+        </article>
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">💄</span>
+            <h3>Gelin Makyajı İçin 4 Hazırlık</h3>
+            <p>Özel gününüzde kusursuz görünmek için önceden yapabileceğiniz şeyler.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Düğünden önce deneme makyajı yaptırın.</li>
+                    <li>Son bir hafta yeni ürün denemeyin.</li>
+                    <li>Bir gün önce cildinizi nemlendirin.</li>
+                    <li>Önceki gece iyi uyumaya özen gösterin.</li>
+                </ol>
+            </details>
+        </article>
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">💇‍♀️</span>
+            <h3>Saç Bakımında 4 Yaygın Hata</h3>
+            <p>Saçınızın yıpranmasına sebep olan alışkanlıklardan uzak durun.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Saçı çok sıcak suyla yıkamak.</li>
+                    <li>Isıtıcı aletleri koruyucu sürmeden kullanmak.</li>
+                    <li>Islak saçı sert taramak.</li>
+                    <li>Uçları uzun süre kestirmemek.</li>
+                </ol>
+            </details>
+        </article>
+
+    </div>
+        <div class="gunun-ipucu">
+        <h3>✨ Günün Güzellik İpucu</h3>
+        <p class="gunun-ipucu-metin" id="ipucu-metin" data-dinamik></p>
+        <button type="button" class="buton" id="ipucu-btn">Yeni İpucu Göster</button>
+    </div>
+</section>
+
+        <!-- SIK SORULAN SORULAR -->
+        <section id="sss" class="sss">
+
+            <h2>Sık Sorulan Sorular</h2>
+
+            <div class="soru-listesi">
+
+                <article class="soru">
+                    <details>
+                        <summary>Hangi cilt tiplerine uygun bakımlar yapıyorsunuz?</summary>
+                        <p>Farklı cilt tiplerine uygun profesyonel bakım uygulamalarımız bulunmaktadır.</p>
+                    </details>
+                </article>
+
+                <article class="soru">
+                    <details>
+                        <summary>Randevu almadan hizmet alabilir miyim?</summary>
+                        <p>Daha iyi hizmet verebilmek için önceden randevu almanızı öneriyoruz.</p>
+                    </details>
+                </article>
+
+                <article class="soru">
+                    <details>
+                        <summary>Uygulamalarınız her cilt tipine uygun mudur?</summary>
+                        <p>Uygulamalar cilt ihtiyaçlarına göre belirlenmektedir.</p>
+                    </details>
+                </article>
+
+            </div>
+        </section>
+
+                <!-- RANDEVU FORMU -->
+        <section id="randevu" class="randevu">
+
+            <h2>Online Randevu Formu</h2>
+
+            <form action="randevu.php" method="post">
+
+                <label for="ad">Adınız Soyadınız</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınız Soyadınız" required>
+
+                <label for="telefon">Telefon Numaranız</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="Telefon Numaranız" required>
+
+                <label for="email">E-posta Adresiniz</label>
+                <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" required>
+
+                <label for="hizmet">Hizmet Seçin</label>
+                <select id="hizmet" name="hizmet" required>
+                    <option value="">Hizmet Seçin</option>
+<option value="Cilt Bakımı">Cilt Bakımı</option>
+<option value="Vücut Bakımı">Vücut Bakımı</option>
+<option value="Profesyonel Makyaj">Profesyonel Makyaj</option>
+<option value="Saç Tasarım">Saç Tasarım</option>
+                </select>
+
+                <label for="gun">Tarih Seçin</label>
+<input type="date" id="gun" required>
+
+<label for="saat">Saat Seçin</label>
+<select id="saat" required disabled>
+    <option value="">Önce tarih seçin</option>
+</select>
+
+<input type="hidden" id="tarih" name="tarih">
+                <button type="submit">Randevu Oluştur</button>
+             
+
+            </form>
+        </section>
+
+        <!-- İLETİŞİM -->
+<section id="iletisim" class="iletisim">
+
+    <h2>İletişim</h2>
+
+    <div class="iletisim-kutu">
+
+        <div class="iletisim-bilgi">
+            <address>
+    Shine Beauty Güzellik Merkezi<br>
+    E-posta: <a href="mailto:info@shinebeauty.com">info@shinebeauty.com</a><br>
+    Telefon: <a href="tel:+905054688964">0505 468 89 64</a>
+</address>
+            <span class="acik-rozet" data-dinamik></span>
+            <h3>Çalışma Saatleri</h3>
+            <table class="saat-tablosu">
+                <tr><td>Pazartesi - Cuma</td><td>09:00 - 19:00</td></tr>
+                <tr><td>Cumartesi</td><td>10:00 - 18:00</td></tr>
+                <tr><td>Pazar</td><td>Kapalı</td></tr>
+            </table>
+        </div>
+
+        <div class="harita">
+            <iframe
+                src="https://maps.google.com/maps?q=Taksim+Meydani+Istanbul&output=embed"
+                title="Shine Beauty konum haritası"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer class="footer">
+
+        <p>© 2026 Shine Beauty. Tüm hakları saklıdır.</p>
+        <p class="egitim-not">Bu site eğitim amaçlı hazırlanmış bir ödev projesidir. Yorumlar, ekip bilgileri, fiyatlar ve iletişim bilgileri örnektir; gerçek bir işletmeyi temsil etmez.</p>
+
+        <div class="footer-linkler">
+            <a href="#hizmetler">Hizmetlerimiz</a>
+            <a href="#sss">SSS</a>
+            <a href="#iletisim">İletişim</a>
+        </div>
+<div class="sosyal">
+    <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="#" aria-label="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+    </a>
+</div>
+    </footer>
+    <div class="cerez" id="cerez" role="dialog" aria-live="polite">
+    <p>🍪 Bu site, deneyiminizi iyileştirmek için çerez kullanır.</p>
+    <div class="cerez-butonlar">
+        <button type="button" id="cerez-kabul">Kabul Et</button>
+        <button type="button" id="cerez-red">Reddet</button>
+    </div>
+</div>
+<a href="https://wa.me/905054688964?text=Merhaba%2C%20randevu%20almak%20istiyorum." class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz">
+    💬 <span class="wp-yazi">WhatsApp</span>
+</a>
+
+<button type="button" id="yukari-btn" class="yukari-btn" aria-label="Sayfanın başına dön">↑</button>
+<script>
+  // 1) FİLTRE BUTONLARI
+  const butonlar = document.querySelectorAll('.filtreler button');
+  const kartlar = document.querySelectorAll('.kart');
+
+  butonlar.forEach(function (buton) {
+    buton.addEventListener('click', function () {
+      const secilen = buton.dataset.filtre;
+
+      kartlar.forEach(function (kart) {
+        if (secilen === 'hepsi' || kart.dataset.grup === secilen) {
+          kart.style.display = '';
+        } else {
+          kart.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // 2) DETAYLI BİLGİ AÇ / KAPAT
+  const detayButonlari = document.querySelectorAll('.detay-btn');
+
+  detayButonlari.forEach(function (buton) {
+    buton.addEventListener('click', function (olay) {
+      olay.preventDefault();
+
+      const detay = buton.nextElementSibling;
+
+      if (detay.hidden) {
+        detay.hidden = false;
+        buton.textContent = cevir('Kapat ↑');
+      } else {
+        detay.hidden = true;
+        buton.textContent = cevir('Detaylı Bilgi →');
+      }
+    });
+  });
+    // 3) KOYU MOD
+  const modButonu = document.getElementById('mod-btn');
+
+  if (localStorage.getItem('tema') === 'koyu') {
+    document.body.classList.add('koyu');
+    modButonu.textContent = '☀️';
+  }
+
+  modButonu.addEventListener('click', function () {
+    document.body.classList.toggle('koyu');
+    const koyuMu = document.body.classList.contains('koyu');
+
+    modButonu.textContent = koyuMu ? '☀️' : '🌙';
+    localStorage.setItem('tema', koyuMu ? 'koyu' : 'acik');
+  });
+    // 4) HAMBURGER MENÜ
+  const hamburger = document.getElementById('hamburger');
+  const menu = document.querySelector('.menu');
+
+  hamburger.addEventListener('click', function () {
+    const acikMi = menu.classList.toggle('acik');
+    hamburger.classList.toggle('acik', acikMi);
+    hamburger.setAttribute('aria-expanded', acikMi);
+  });
+
+  menu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      menu.classList.remove('acik');
+      hamburger.classList.remove('acik');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // 5) KAMPANYA ŞERİDİNİ KAPAT
+  const kampanya = document.getElementById('kampanya');
+  document.getElementById('kampanya-kapat').addEventListener('click', function () {
+    kampanya.style.display = 'none';
+  });
+
+  // 6) YUKARI ÇIK DÜĞMESİ
+  const yukariButonu = document.getElementById('yukari-btn');
+
+  window.addEventListener('scroll', function () {
+    yukariButonu.classList.toggle('goster', window.scrollY > 400);
+  });
+
+  yukariButonu.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  
+
+  // 8) KAYDIRINCA BELİRME ANİMASYONU
+   const belirecekler = document.querySelectorAll('.kart, .ozellik, .soru, .uzman, .ipucu, h2');
+
+  if ('IntersectionObserver' in window) {
+    const gozlemci = new IntersectionObserver(function (girisler) {
+      girisler.forEach(function (giris) {
+        if (giris.isIntersecting) {
+          giris.target.classList.add('gorunur');
+          gozlemci.unobserve(giris.target);
+
+          setTimeout(function () {
+            giris.target.classList.remove('belir', 'gorunur');
+          }, 800);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    belirecekler.forEach(function (oge) {
+      oge.classList.add('belir');
+      gozlemci.observe(oge);
+    });
+  }
+    // 9) DİL DEĞİŞTİR (TR / ENG)
+  const ceviri = {
+    "Bu site eğitim amaçlı hazırlanmış bir ödev projesidir. Yorumlar, ekip bilgileri, fiyatlar ve iletişim bilgileri örnektir; gerçek bir işletmeyi temsil etmez.": "This site is a student project made for educational purposes. Reviews, team details, prices and contact information are samples and do not represent a real business.",
+     "Ekibimiz": "Our Team",
+    "✨ Günün Güzellik İpucu": "✨ Beauty Tip of the Day",
+    "Yeni İpucu Göster": "Show New Tip",
+     "Tarih Seçin": "Select Date",
+    "Saat Seçin": "Select Time",
+    "Shine Beauty | Güzellik Merkezi": "Shine Beauty | Beauty Center",
+
+    "🎉 Yeni müşterilere ilk bakımda %20 indirim!": "🎉 20% off your first treatment for new customers!",
+    "Hemen Randevu Al": "Book Now",
+    "Kapat": "Close",
+
+    "Anasayfa": "Home",
+    "Hizmetlerimiz": "Our Services",
+    "Yorumlar": "Reviews",
+    "Hakkımızda": "About Us",
+    "SSS": "FAQ",
+    "İletişim": "Contact",
+    "Randevu Al": "Book Appointment",
+
+    "Güzelliğinizi ve Zarafetinizi Keşfedin": "Discover Your Beauty and Elegance",
+    "Profesyonel dokunuşlar ve lüks bakım deneyimi ile kendinizi yeniden tanıyın.": "Rediscover yourself with professional touches and a luxury care experience.",
+    "Cilt bakımından makyaja, vücut bakımından saç tasarıma kadar ihtiyacınız olan her şeyi tek çatı altında, size özel hazırlanan uygulamalarla sunuyoruz.": "From skin care to makeup, body care to hair styling, we offer everything you need under one roof, with treatments prepared just for you.",
+    "✔ Uzman ekip": "✔ Expert team",
+    "✔ Kişiye özel bakım": "✔ Personalized care",
+    "✔ Hijyenik ortam": "✔ Hygienic environment",
+
+    "Neden Shine Beauty?": "Why Shine Beauty?",
+    "Uzman Ekip": "Expert Team",
+    "Alanında deneyimli ve eğitimli uzmanlarla çalışıyoruz.": "We work with experienced and trained specialists.",
+    "Hijyenik Ortam": "Hygienic Environment",
+    "Her uygulamada tek kullanımlık ve sterilize ürünler kullanılır.": "Disposable and sterilized products are used in every treatment.",
+    "Kişiye Özel Bakım": "Personalized Care",
+    "Cilt ve ihtiyaç analizine göre size özel uygulama planlanır.": "A treatment plan is made for you based on your skin and needs.",
+    "500+ Mutlu Müşteri": "500+ Happy Customers",
+    "5 yılı aşkın deneyimle memnuniyeti ön planda tutuyoruz.": "With over 5 years of experience, we put satisfaction first.",
+
+    "Özel Bakım Hizmetlerimiz": "Our Special Care Services",
+    "Tümü": "All",
+    "Cilt Bakım": "Skin Care",
+    "Vücut Bakım": "Body Care",
+    "Makyaj": "Makeup",
+    "Saç Tasarım": "Hair Design",
+
+    "Cilt Bakımı": "Skin Care",
+    "Cildinize özel profesyonel bakım uygulamaları.": "Professional care treatments made for your skin.",
+    "Vücut Bakımı": "Body Care",
+    "Yenilenmek ve kendinizi iyi hissetmek için özel bakımlar.": "Special treatments to renew yourself and feel good.",
+    "Profesyonel Makyaj": "Professional Makeup",
+    "Özel günleriniz için profesyonel makyaj hizmeti.": "Professional makeup service for your special days.",
+    "Tarzınıza uygun profesyonel saç şekillendirme hizmeti.": "Professional hair styling that suits your style.",
+    "Detaylı Bilgi →": "More Info →",
+    "Kapat ↑": "Close ↑",
+
+    "Süre:": "Duration:",
+    "Yaklaşık 60 dakika": "About 60 minutes",
+    "Yaklaşık 45-90 dakika": "About 45-90 minutes",
+    "Yaklaşık 45-120 dakika": "About 45-120 minutes",
+    "Uzman ekibimiz önce cilt tipinizi analiz eder. Ardından temizleme, peeling, maske ve nemlendirme adımlarıyla cildinize uygun bir bakım uygular.": "Our expert team first analyzes your skin type. Then they apply a suitable treatment with cleansing, peeling, mask and moisturizing steps.",
+    "Vücut peelingi, masaj ve nemlendirici bakım adımlarını içerir. Hem rahatlamanıza hem de cildinizin yenilenmesine yardımcı olur.": "Includes body peeling, massage and moisturizing steps. It helps you relax and renews your skin.",
+    "Düğün, nişan, mezuniyet ve davet gibi özel günler için yüz hatlarınıza ve kıyafetinize uygun makyaj yapılır.": "For special days such as weddings, engagements, graduations and parties, makeup is done to suit your features and outfit.",
+    "Saç kesimi, fön, topuz ve özel gün saç tasarımları sunulur. Yüz şeklinize ve tarzınıza uygun model birlikte seçilir.": "We offer haircuts, blow-dry, updos and special occasion styles. The style is chosen together to suit your face shape.",
+    "Kimler için uygun:": "Suitable for:",
+    "Kuru, yağlı, karma ve hassas cilt tipleri.": "Dry, oily, combination and sensitive skin types.",
+    "Yorgunluktan kurtulmak ve cildini yenilemek isteyen herkes.": "Anyone who wants to relieve tiredness and renew their skin.",
+    "Saçına yeni bir görünüm vermek isteyen herkes.": "Anyone who wants a new look for their hair.",
+    "İpucu:": "Tip:",
+    "Özel günlerde en az 1 hafta önceden randevu almanızı öneririz.": "For special occasions, we recommend booking at least 1 week in advance.",
+
+    "Klasik Cilt Bakımı": "Classic Skin Care",
+    "Leke Bakımı": "Spot Treatment",
+    "Rahatlatıcı Masaj (45 dk)": "Relaxing Massage (45 min)",
+    "Vücut Peelingi": "Body Peeling",
+    "Bölgesel İnceltme": "Targeted Slimming",
+    "Günlük Makyaj": "Daily Makeup",
+    "Gelin Makyajı": "Bridal Makeup",
+    "Nişan / Davet Makyajı": "Engagement / Party Makeup",
+    "Fön": "Blow-dry",
+    "Saç Kesimi": "Haircut",
+    "Topuz / Özel Gün Saçı": "Updo / Special Occasion Hair",
+    "Fiyatlar:": "Prices:",
+
+    "Müşterilerimiz Ne Diyor?": "What Our Customers Say",
+    "* Bu yorumlar örnek amaçlıdır.": "* These reviews are samples.",
+    "Cilt bakımından çok memnun kaldım. Ekip hem ilgili hem de çok profesyonel. Kesinlikle tekrar geleceğim.": "I was very happy with the skin care. The team is both caring and very professional. I will definitely come again.",
+    "Düğünüm için makyaj yaptırdım, tam istediğim gibi oldu. Gün boyu hiç bozulmadı.": "I had my makeup done for my wedding and it was exactly what I wanted. It did not fade all day.",
+    "Ortam çok temiz ve rahat. Vücut bakımından sonra kendimi çok yenilenmiş hissettim.": "The place is very clean and comfortable. I felt so refreshed after the body care.",
+    "5 üzerinden 5 yıldız": "5 out of 5 stars",
+    "5 üzerinden 4 yıldız": "4 out of 5 stars",
+
+    "Shine Beauty, güzellik ve bakım alanında profesyonel hizmetler sunarak kendinizi özel ve iyi hissetmenizi amaçlayan bir güzellik merkezidir.": "Shine Beauty is a beauty center that offers professional beauty and care services so that you feel special and good.",
+    "Güzelliğinizi ön plana çıkarmak için kaliteli ve profesyonel hizmet sunuyoruz.": "We provide quality and professional service to bring out your beauty.",
+    "Daha Fazla Bilgi": "Learn More",
+
+    "Sık Sorulan Sorular": "Frequently Asked Questions",
+    "Hangi cilt tiplerine uygun bakımlar yapıyorsunuz?": "Which skin types do you offer treatments for?",
+    "Farklı cilt tiplerine uygun profesyonel bakım uygulamalarımız bulunmaktadır.": "We have professional treatments suitable for different skin types.",
+    "Randevu almadan hizmet alabilir miyim?": "Can I get a service without an appointment?",
+    "Daha iyi hizmet verebilmek için önceden randevu almanızı öneriyoruz.": "To serve you better, we recommend booking an appointment in advance.",
+    "Uygulamalarınız her cilt tipine uygun mudur?": "Are your treatments suitable for every skin type?",
+    "Uygulamalar cilt ihtiyaçlarına göre belirlenmektedir.": "Treatments are chosen according to your skin needs.",
+
+    "Online Randevu Formu": "Online Appointment Form",
+    "Adınız Soyadınız": "Your Full Name",
+    "Telefon Numaranız": "Your Phone Number",
+    "E-posta Adresiniz": "Your E-mail Address",
+    "Hizmet Seçin": "Select a Service",
+    "Tarih ve Saat Seçin": "Select Date and Time",
+    "Randevu Oluştur": "Book Appointment",
+    "✅ Randevu talebiniz alındı! En kısa sürede sizinle iletişime geçeceğiz.": "✅ Your appointment request has been received! We will contact you shortly.",
+
+    "Shine Beauty Güzellik Merkezi": "Shine Beauty Beauty Center",
+    "E-posta:": "E-mail:",
+    "Telefon:": "Phone:",
+    "Çalışma Saatleri": "Opening Hours",
+    "Pazartesi - Cuma": "Monday - Friday",
+    "Cumartesi": "Saturday",
+    "Pazar": "Sunday",
+    "Kapalı": "Closed",
+
+    "© 2026 Shine Beauty. Tüm hakları saklıdır.": "© 2026 Shine Beauty. All rights reserved.",
+
+    "Koyu modu aç veya kapat": "Toggle dark mode",
+    "Menüyü aç veya kapat": "Toggle menu",
+    "Dil seçimi": "Language",
+    "Shine Beauty logosu": "Shine Beauty logo",
+    "Profesyonel cilt bakımı uygulaması": "Professional skin care treatment",
+    "Shine Beauty konum haritası": "Shine Beauty location map",
+    "WhatsApp ile yaz": "Message us on WhatsApp",
+    "Sayfanın başına dön": "Back to top",
+        "Uzman Ekibimiz": "Our Expert Team",
+    "Cilt Bakım Uzmanı": "Skin Care Specialist",
+    "Makyaj Sanatçısı": "Makeup Artist",
+    "Saç Tasarım Uzmanı": "Hair Design Specialist",
+    "Vücut Bakım Terapisti": "Body Care Therapist",
+    "8 yıllık deneyim": "8 years of experience",
+    "6 yıllık deneyim": "6 years of experience",
+    "10 yıllık deneyim": "10 years of experience",
+    "5 yıllık deneyim": "5 years of experience",
+
+    "Saç tasarımı harikaydı, tam hayal ettiğim modeli yaptılar. Çok memnun kaldım.": "The hair styling was wonderful, they made exactly the style I imagined. I'm very happy.",
+    "Randevu almak çok kolay, ekip güler yüzlü ve işini titizlikle yapıyor.": "Booking is very easy, the team is friendly and works carefully.",
+    "Önceki yorum": "Previous review",
+    "Sonraki yorum": "Next review",
+
+    "Bakım İpuçları": "Care Tips",
+    "Devamını Oku": "Read More",
+    "Cilt Bakımında 5 Altın Kural": "5 Golden Rules of Skin Care",
+    "Sağlıklı bir cilt için günlük alışkanlıklar, bakımlar kadar önemlidir.": "For healthy skin, daily habits matter as much as treatments.",
+    "Yüzünüzü sabah ve akşam nazikçe temizleyin.": "Gently cleanse your face morning and evening.",
+    "Cilt tipinize uygun nemlendirici kullanın.": "Use a moisturizer that suits your skin type.",
+    "Her gün güneş kremi sürün.": "Apply sunscreen every day.",
+    "Bol su için ve düzenli uyuyun.": "Drink plenty of water and sleep regularly.",
+    "Makyajla yatmayın.": "Do not go to bed with makeup on.",
+    "Gelin Makyajı İçin 4 Hazırlık": "4 Preparations for Bridal Makeup",
+    "Özel gününüzde kusursuz görünmek için önceden yapabileceğiniz şeyler.": "Things you can do beforehand to look flawless on your special day.",
+    "Düğünden önce deneme makyajı yaptırın.": "Have a trial makeup before the wedding.",
+    "Son bir hafta yeni ürün denemeyin.": "Do not try new products in the last week.",
+    "Bir gün önce cildinizi nemlendirin.": "Moisturize your skin the day before.",
+    "Önceki gece iyi uyumaya özen gösterin.": "Make sure to sleep well the night before.",
+    "Saç Bakımında 4 Yaygın Hata": "4 Common Hair Care Mistakes",
+    "Saçınızın yıpranmasına sebep olan alışkanlıklardan uzak durun.": "Avoid habits that damage your hair.",
+    "Saçı çok sıcak suyla yıkamak.": "Washing hair with very hot water.",
+    "Isıtıcı aletleri koruyucu sürmeden kullanmak.": "Using heat tools without a protectant.",
+    "Islak saçı sert taramak.": "Brushing wet hair roughly.",
+    "Uçları uzun süre kestirmemek.": "Not trimming the ends for a long time.",
+        "Cilt Tipini Keşfet": "Discover Your Skin Type",
+    "Birkaç soruyu yanıtlayın, size uygun bakımı önerelim.": "Answer a few questions and we will recommend the right treatment for you.",
+    "Fiyat Hesaplayıcı": "Price Calculator",
+    "İstediğiniz hizmetleri seçin, toplam tutarı anında görün. 2 hizmette %10, 3 ve üzeri hizmette %15 paket indirimi!": "Choose the services you want and see the total instantly. 10% package discount for 2 services, 15% for 3 or more!",
+    "🍪 Bu site, deneyiminizi iyileştirmek için çerez kullanır.": "🍪 This site uses cookies to improve your experience.",
+    "Kabul Et": "Accept",
+    "Reddet": "Decline",
+      
+  };
+
+  let aktifDil = 'tr';
+  try { aktifDil = localStorage.getItem('dil') || 'tr'; } catch (e) {}
+
+  const orijinaller = new Map();
+  const baslikTR = document.title;
+  const nitelikler = ['placeholder', 'aria-label', 'title', 'alt'];
+
+  function cevir(metin) {
+    return (aktifDil === 'en' && ceviri[metin]) ? ceviri[metin] : metin;
+  }
+
+  function dilUygula(dil) {
+    aktifDil = dil;
+
+    // Sayfadaki yazılar
+    const yuru = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let dugum;
+    while ((dugum = yuru.nextNode())) {
+      const ust = dugum.parentNode;
+      if (ust.nodeName === 'SCRIPT' || ust.nodeName === 'STYLE') continue;
+            if (ust.closest && ust.closest('[data-dinamik]')) continue;
+      if (ust.classList && ust.classList.contains('detay-btn')) continue;
+
+      if (!orijinaller.has(dugum)) orijinaller.set(dugum, dugum.nodeValue);
+      const orijinal = orijinaller.get(dugum);
+
+      if (dil === 'tr') {
+        dugum.nodeValue = orijinal;
+        continue;
+      }
+
+      const anahtar = orijinal.replace(/\s+/g, ' ').trim();
+      if (ceviri[anahtar]) {
+        const bas = /^\s/.test(orijinal) ? ' ' : '';
+        const son = /\s$/.test(orijinal) ? ' ' : '';
+        dugum.nodeValue = bas + ceviri[anahtar] + son;
+      }
+    }
+
+    // Detaylı Bilgi düğmeleri (açık mı kapalı mı diye bakıyoruz)
+    document.querySelectorAll('.detay-btn').forEach(function (b) {
+      const detay = b.nextElementSibling;
+      const acik = detay && !detay.hidden;
+      b.textContent = cevir(acik ? 'Kapat ↑' : 'Detaylı Bilgi →');
+    });
+
+    // placeholder, aria-label, title, alt
+    document.querySelectorAll('[placeholder],[aria-label],[title],[alt]').forEach(function (el) {
+      nitelikler.forEach(function (n) {
+        if (!el.hasAttribute(n)) return;
+        const kayit = 'data-orj-' + n;
+        if (!el.hasAttribute(kayit)) el.setAttribute(kayit, el.getAttribute(n));
+        const orj = el.getAttribute(kayit);
+        el.setAttribute(n, (dil === 'en' && ceviri[orj]) ? ceviri[orj] : orj);
+      });
+    });
+
+    document.title = (dil === 'en' && ceviri[baslikTR]) ? ceviri[baslikTR] : baslikTR;
+    document.documentElement.lang = dil;
+
+    document.querySelectorAll('.dil-btn').forEach(function (b) {
+      b.classList.toggle('aktif', b.dataset.dil === dil);
+    });
+    (window.dilKancalari || []).forEach(function (f) { f(dil); });
+    try { localStorage.setItem('dil', dil); } catch (e) {}
+  }
+
+  document.querySelectorAll('.dil-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      dilUygula(b.dataset.dil);
+    });
+  });
+
+  dilUygula(aktifDil);
+    // 10) AÇILIŞ ANİMASYONU
+  const acilis = document.getElementById('acilis');
+
+  function acilisKapat() {
+    if (!acilis) return;
+    acilis.classList.add('bitti');
+    setTimeout(function () { acilis.remove(); }, 700);
+  }
+
+  window.addEventListener('load', function () {
+    setTimeout(acilisKapat, 1200);
+  });
+  setTimeout(acilisKapat, 4000); // yedek: yükleme takılırsa yine de kapat
+
+  // 11) YORUM KAYDIRICISI
+  const yorumKutu = document.getElementById('yorum-kartlari');
+
+  function yorumKaydir(yon) {
+    const kart = yorumKutu.querySelector('.yorum');
+    const adim = kart.offsetWidth + 25;
+    const son = yorumKutu.scrollWidth - yorumKutu.clientWidth;
+    let hedef = yorumKutu.scrollLeft + yon * adim;
+
+    if (hedef > son + 5) hedef = 0;
+    if (hedef < 0) hedef = son;
+
+    yorumKutu.scrollTo({ left: hedef, behavior: 'smooth' });
+  }
+
+  document.getElementById('yorum-ileri').addEventListener('click', function () { yorumKaydir(1); });
+  document.getElementById('yorum-geri').addEventListener('click', function () { yorumKaydir(-1); });
+
+  let yorumZamanlayici = setInterval(function () { yorumKaydir(1); }, 4000);
+
+  yorumKutu.addEventListener('mouseenter', function () { clearInterval(yorumZamanlayici); });
+  yorumKutu.addEventListener('mouseleave', function () {
+    yorumZamanlayici = setInterval(function () { yorumKaydir(1); }, 4000);
+  });
+    window.dilKancalari = window.dilKancalari || [];
+
+  // 12) CİLT TİPİ TESTİ
+  const testSorulari = [
+    {
+      tr: 'Yüzünüzü yıkadıktan 1-2 saat sonra cildiniz nasıl hissettiriyor?',
+      en: 'How does your skin feel 1-2 hours after washing your face?',
+      secenekler: [
+        { tr: 'Gergin ve kuru', en: 'Tight and dry', tip: 'kuru' },
+        { tr: 'Her yer parlak ve yağlı', en: 'Shiny and oily all over', tip: 'yagli' },
+        { tr: 'Sadece alın ve burnum yağlı', en: 'Only my forehead and nose are oily', tip: 'karma' },
+        { tr: 'Kızarıklık veya yanma olur', en: 'Redness or stinging', tip: 'hassas' }
+      ]
+    },
+    {
+      tr: 'Gözenekleriniz nasıl görünüyor?',
+      en: 'How do your pores look?',
+      secenekler: [
+        { tr: 'Neredeyse hiç görünmüyor', en: 'Almost invisible', tip: 'kuru' },
+        { tr: 'Geniş ve belirgin', en: 'Large and visible', tip: 'yagli' },
+        { tr: 'Burun ve çenede belirgin', en: 'Visible on nose and chin', tip: 'karma' },
+        { tr: 'İnce ama cildim kolay kızarır', en: 'Fine, but my skin reddens easily', tip: 'hassas' }
+      ]
+    },
+    {
+      tr: 'Gün içinde cildiniz ne kadar parlıyor?',
+      en: 'How shiny does your skin get during the day?',
+      secenekler: [
+        { tr: 'Hiç parlamaz, hatta pullanır', en: 'Never shiny, may even flake', tip: 'kuru' },
+        { tr: 'Öğleye kadar çok parlar', en: 'Very shiny by noon', tip: 'yagli' },
+        { tr: 'Sadece T bölgesi parlar', en: 'Only the T-zone gets shiny', tip: 'karma' },
+        { tr: 'Parlamaz ama kolay tahriş olur', en: 'Not shiny but irritates easily', tip: 'hassas' }
+      ]
+    },
+    {
+      tr: 'Yeni bir ürün denediğinizde ne olur?',
+      en: 'What happens when you try a new product?',
+      secenekler: [
+        { tr: 'Cildim çekilir ve pullanır', en: 'My skin tightens and flakes', tip: 'kuru' },
+        { tr: 'Sivilce çıkabilir', en: 'I may break out', tip: 'yagli' },
+        { tr: 'Bazı bölgeler yağlanır, bazıları kurur', en: 'Some areas get oily, others dry', tip: 'karma' },
+        { tr: 'Hemen kızarır veya yanar', en: 'It reddens or burns right away', tip: 'hassas' }
+      ]
+    }
+  ];
+
+  const testSonuclari = {
+    kuru: {
+      emoji: '🌵',
+      ad: { tr: 'Kuru Cilt', en: 'Dry Skin' },
+      acik: { tr: 'Cildiniz nem ve yağ desteğine ihtiyaç duyuyor. Gerginlik ve pullanma görülebilir.', en: 'Your skin needs moisture and oil. Tightness and flaking may occur.' },
+      oneri: { tr: 'Hydrafacial (1.500 ₺): yoğun nem desteği', en: 'Hydrafacial (1,500 ₺): deep hydration' }
+    },
+    yagli: {
+      emoji: '💧',
+      ad: { tr: 'Yağlı Cilt', en: 'Oily Skin' },
+      acik: { tr: 'Cildiniz fazla yağ üretiyor. Gözenek temizliği ve denge önemli.', en: 'Your skin produces extra oil. Pore cleansing and balance are important.' },
+      oneri: { tr: 'Klasik Cilt Bakımı (800 ₺): derin temizlik ve gözenek bakımı', en: 'Classic Skin Care (800 ₺): deep cleansing and pore care' }
+    },
+    karma: {
+      emoji: '⚖️',
+      ad: { tr: 'Karma Cilt', en: 'Combination Skin' },
+      acik: { tr: 'T bölgeniz yağlı, yanaklarınız normal ya da kuru. Dengeli bakım gerekiyor.', en: 'Your T-zone is oily while your cheeks are normal or dry. Balanced care is needed.' },
+      oneri: { tr: 'Klasik Cilt Bakımı (800 ₺): bölgeye göre dengeli bakım', en: 'Classic Skin Care (800 ₺): balanced care by zone' }
+    },
+    hassas: {
+      emoji: '🌸',
+      ad: { tr: 'Hassas Cilt', en: 'Sensitive Skin' },
+      acik: { tr: 'Cildiniz çabuk tepki veriyor. Nazik ürünler ve yumuşak uygulamalar en iyisi.', en: 'Your skin reacts quickly. Gentle products and soft treatments are best.' },
+      oneri: { tr: 'Hydrafacial (1.500 ₺): nazik temizlik ve nemlendirme', en: 'Hydrafacial (1,500 ₺): gentle cleansing and hydration' }
+    }
+  };
+
+  const testIcerik = document.getElementById('test-icerik');
+  const testCubuk = document.getElementById('test-cubuk');
+  let testAdim = 0;
+  let testBitti = false;
+  let testPuan = { kuru: 0, yagli: 0, karma: 0, hassas: 0 };
+
+  function testCiz() {
+    const d = aktifDil === 'en' ? 'en' : 'tr';
+
+    if (!testBitti) {
+      const s = testSorulari[testAdim];
+      testCubuk.style.width = (testAdim / testSorulari.length * 100) + '%';
+
+      const butonlar = s.secenekler.map(function (sec, i) {
+        return '<button type="button" class="test-secenek" data-i="' + i + '">' + sec[d] + '</button>';
+      }).join('');
+
+      testIcerik.innerHTML =
+        '<p class="test-sayac">' + (d === 'en' ? 'Question ' : 'Soru ') + (testAdim + 1) + ' / ' + testSorulari.length + '</p>' +
+        '<h3>' + s[d] + '</h3>' +
+        '<div class="test-secenekler">' + butonlar + '</div>';
+      return;
+    }
+
+    testCubuk.style.width = '100%';
+    let kazanan = 'kuru';
+    Object.keys(testPuan).forEach(function (k) {
+      if (testPuan[k] > testPuan[kazanan]) kazanan = k;
+    });
+    const r = testSonuclari[kazanan];
+
+    testIcerik.innerHTML =
+      '<span class="test-emoji">' + r.emoji + '</span>' +
+      '<p class="test-etiket">' + (d === 'en' ? 'Your skin type:' : 'Cilt tipiniz:') + '</p>' +
+      '<h3>' + r.ad[d] + '</h3>' +
+      '<p>' + r.acik[d] + '</p>' +
+      '<p class="test-oneri"><strong>' + (d === 'en' ? 'Our suggestion: ' : 'Önerimiz: ') + '</strong>' + r.oneri[d] + '</p>' +
+      '<div class="test-butonlar">' +
+        '<a href="#randevu" class="buton test-randevu">' + (d === 'en' ? 'Book Appointment' : 'Randevu Al') + '</a>' +
+        '<button type="button" class="buton buton-acik test-tekrar">' + (d === 'en' ? 'Retake the Test' : 'Testi Tekrarla') + '</button>' +
+      '</div>' +
+      '<p class="test-not">' + (d === 'en' ? 'This test is for information only. Ask our expert for a precise analysis.' : 'Bu test bilgilendirme amaçlıdır. Kesin analiz için uzmanımıza danışın.') + '</p>';
+  }
+
+  testIcerik.addEventListener('click', function (o) {
+    const sec = o.target.closest('.test-secenek');
+    if (sec) {
+      const tip = testSorulari[testAdim].secenekler[Number(sec.dataset.i)].tip;
+      testPuan[tip]++;
+      testAdim++;
+      if (testAdim >= testSorulari.length) testBitti = true;
+      testCiz();
+      return;
+    }
+    if (o.target.closest('.test-tekrar')) {
+      testAdim = 0;
+      testBitti = false;
+      testPuan = { kuru: 0, yagli: 0, karma: 0, hassas: 0 };
+      testCiz();
+      return;
+    }
+    if (o.target.closest('.test-randevu')) {
+      const s = document.getElementById('hizmet');
+      if (s) s.value = 'Cilt Bakımı';
+    }
+  });
+
+  window.dilKancalari.push(testCiz);
+  testCiz();
+
+  // 13) FİYAT HESAPLAYICI
+  const hesKutular = document.querySelectorAll('.hes-oge input');
+  const hesOzet = document.getElementById('hes-ozet');
+
+  function para(n) {
+    return n.toLocaleString('tr-TR') + ' ₺';
+  }
+
+  function hesapCiz() {
+    const en = aktifDil === 'en';
+    let adet = 0;
+    let toplam = 0;
+
+    hesKutular.forEach(function (k) {
+      if (k.checked) {
+        adet++;
+        toplam += Number(k.dataset.fiyat);
+      }
+    });
+
+    if (adet === 0) {
+      hesOzet.innerHTML = '<p class="hes-bos">' + (en ? 'Select at least one service.' : 'En az bir hizmet seçin.') + '</p>';
+      return;
+    }
+
+    const oran = adet >= 3 ? 0.15 : (adet === 2 ? 0.10 : 0);
+    const indirim = Math.round(toplam * oran);
+    const net = toplam - indirim;
+
+    let html =
+      '<div class="hes-satir"><span>' + (en ? 'Selected services' : 'Seçilen hizmet') + '</span><span>' + adet + '</span></div>' +
+      '<div class="hes-satir"><span>' + (en ? 'Subtotal' : 'Ara toplam') + '</span><span>' + para(toplam) + '</span></div>';
+
+    if (oran > 0) {
+      html += '<div class="hes-satir hes-indirim"><span>' + (en ? 'Package discount' : 'Paket indirimi') + ' (%' + (oran * 100) + ')</span><span>-' + para(indirim) + '</span></div>';
+    } else {
+      html += '<div class="hes-satir"><span>' + (en ? 'Add 1 more service for 10% off!' : '1 hizmet daha ekleyin, %10 indirim!') + '</span></div>';
+    }
+
+    html += '<div class="hes-satir hes-toplam"><span>' + (en ? 'Total' : 'Toplam') + '</span><span>' + para(net) + '</span></div>' +
+            '<a href="#randevu" class="buton">' + (en ? 'Book Appointment' : 'Randevu Al') + '</a>';
+
+    hesOzet.innerHTML = html;
+  }
+
+  hesKutular.forEach(function (k) { k.addEventListener('change', hesapCiz); });
+  window.dilKancalari.push(hesapCiz);
+  hesapCiz();
+
+  // 15) ÇEREZ BİLDİRİMİ
+  const cerezKutu = document.getElementById('cerez');
+  let cerezKayit = null;
+  try { cerezKayit = localStorage.getItem('cerez'); } catch (e) {}
+
+  if (!cerezKayit) {
+    setTimeout(function () { cerezKutu.classList.add('goster'); }, 2500);
+  }
+
+  ['cerez-kabul', 'cerez-red'].forEach(function (id) {
+    document.getElementById(id).addEventListener('click', function () {
+      try { localStorage.setItem('cerez', id === 'cerez-kabul' ? 'kabul' : 'red'); } catch (e) {}
+      cerezKutu.classList.remove('goster');
+    });
+  });
+
+  // 16) FARE PARILTISI
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const parıltıRenkleri = ['#e39be3', '#b45db4', '#f3c6f0', '#ffd27a'];
+    let sonParilti = 0;
+
+    document.addEventListener('mousemove', function (o) {
+      const simdi = Date.now();
+      if (simdi - sonParilti < 45) return;
+      sonParilti = simdi;
+
+      const p = document.createElement('span');
+      p.className = 'parilti';
+      p.setAttribute('data-dinamik', '');
+      p.textContent = '✦';
+      p.style.left = o.clientX + 'px';
+      p.style.top = o.clientY + 'px';
+      p.style.color = parıltıRenkleri[Math.floor(Math.random() * parıltıRenkleri.length)];
+      p.style.fontSize = (10 + Math.random() * 10) + 'px';
+      p.style.setProperty('--dx', (Math.random() * 30 - 15) + 'px');
+      document.body.appendChild(p);
+
+      setTimeout(function () { p.remove(); }, 800);
+    });
+  }
+  // 18) RANDEVU: SADECE ÇALIŞMA SAATLERİ
+  const gunKutusu = document.getElementById('gun');
+  const saatKutusu = document.getElementById('saat');
+  const tarihGizli = document.getElementById('tarih');
+
+  // Pazar kapalı. Son randevu, kapanıştan 1 saat önce.
+  const calismaSaatleri = {
+    1: [9, 18], 2: [9, 18], 3: [9, 18], 4: [9, 18], 5: [9, 18], // Pzt-Cuma
+    6: [10, 17]                                                  // Cumartesi
+  };
+
+  function yerelTarih(d) {
+    return d.getFullYear() + '-' +
+      String(d.getMonth() + 1).padStart(2, '0') + '-' +
+      String(d.getDate()).padStart(2, '0');
+  }
+
+  gunKutusu.min = yerelTarih(new Date());
+
+  function saatListesiYap() {
+    const en = aktifDil === 'en';
+    const eskiSaat = saatKutusu.value;
+    saatKutusu.innerHTML = '';
+    tarihGizli.value = '';
+
+    if (!gunKutusu.value) {
+      saatKutusu.disabled = true;
+      saatKutusu.innerHTML = '<option value="">' + (en ? 'Select a date first' : 'Önce tarih seçin') + '</option>';
+      return;
+    }
+
+    const p = gunKutusu.value.split('-');
+    const secilen = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    const aralik = calismaSaatleri[secilen.getDay()];
+
+    if (!aralik) {
+      saatKutusu.disabled = true;
+      saatKutusu.innerHTML = '<option value="">' + (en ? 'Closed on this day' : 'Bu gün kapalıyız') + '</option>';
+      return;
+    }
+
+    const simdi = new Date();
+    const bugunMu = gunKutusu.value === yerelTarih(simdi);
+    let secenek = '<option value="">' + (en ? 'Select a time' : 'Saat seçin') + '</option>';
+    let adet = 0;
+
+    for (let s = aralik[0]; s <= aralik[1]; s++) {
+      if (bugunMu && s <= simdi.getHours()) continue; // geçmiş saatleri koyma
+      const metin = String(s).padStart(2, '0') + ':00';
+      secenek += '<option value="' + metin + '">' + metin + '</option>';
+      adet++;
+    }
+
+    if (adet === 0) {
+      saatKutusu.disabled = true;
+      saatKutusu.innerHTML = '<option value="">' + (en ? 'No times left today' : 'Bugün için saat kalmadı') + '</option>';
+      return;
+    }
+
+    saatKutusu.disabled = false;
+    saatKutusu.innerHTML = secenek;
+
+    // Dil değişince önceki seçim geri gelsin
+    if (eskiSaat && saatKutusu.querySelector('option[value="' + eskiSaat + '"]')) {
+      saatKutusu.value = eskiSaat;
+      tarihBirlestir();
+    }
+  }
+
+  function tarihBirlestir() {
+    tarihGizli.value = (gunKutusu.value && saatKutusu.value) ? gunKutusu.value + 'T' + saatKutusu.value : '';
+  }
+
+  gunKutusu.addEventListener('change', saatListesiYap);
+  saatKutusu.addEventListener('change', tarihBirlestir);
+  window.dilKancalari.push(saatListesiYap);
+
+    // 19) GÜNÜN GÜZELLİK İPUCU
+  const gunIpuclari = [
+    { tr: 'Güneş kremini sadece yazın değil, her mevsim ve her gün sürün.', en: 'Wear sunscreen every day, not just in summer.' },
+    { tr: 'Yüzünüzü çok sıcak suyla yıkamayın, ılık su cildi daha az kurutur.', en: 'Do not wash your face with very hot water, lukewarm water dries skin less.' },
+    { tr: 'Makyajla uyumak gözenekleri tıkar. Yatmadan önce mutlaka temizleyin.', en: 'Sleeping in makeup clogs pores. Always cleanse before bed.' },
+    { tr: 'Bol su içmek cildin nem dengesini korumaya yardımcı olur.', en: 'Drinking plenty of water helps keep your skin hydrated.' },
+    { tr: 'Haftada 1-2 kez nazik bir peeling cildin yenilenmesine yardımcı olur.', en: 'A gentle peel once or twice a week helps skin renew itself.' },
+    { tr: 'Islak saçı havluyla ovmak yerine nazikçe sıkarak kurulayın.', en: 'Pat wet hair dry with a towel instead of rubbing it.' },
+    { tr: 'Saç uçlarını 8-10 haftada bir aldırmak kırılmayı azaltır.', en: 'Trimming hair ends every 8-10 weeks reduces breakage.' },
+    { tr: 'Isıtıcı aletlerden önce mutlaka ısı koruyucu sprey kullanın.', en: 'Always use a heat protectant before hot styling tools.' },
+    { tr: 'Düzenli uyku, cildin gece onarımı için en doğal bakımdır.', en: 'Regular sleep is the most natural skin repair at night.' },
+    { tr: 'Yeni bir ürünü yüzünüze sürmeden önce kolunuzda deneyin.', en: 'Patch-test a new product on your arm before using it on your face.' },
+    { tr: 'Gözaltı için yüzük parmağınızla hafifçe dokunun, cilt orada çok ince.', en: 'Use your ring finger lightly around the eyes, the skin there is very thin.' },
+    { tr: 'Makyaj fırçalarınızı haftada bir yıkayın.', en: 'Wash your makeup brushes once a week.' }
+  ];
+
+  const ipucuMetin = document.getElementById('ipucu-metin');
+  const ipucuBtn = document.getElementById('ipucu-btn');
+  let ipucuNo = -1;
+
+  function ipucuCiz() {
+    const en = aktifDil === 'en';
+    if (ipucuNo < 0) {
+      ipucuMetin.textContent = en ? 'Press the button for a tip!' : 'Bir ipucu için düğmeye basın!';
+    } else {
+      ipucuMetin.textContent = gunIpuclari[ipucuNo][en ? 'en' : 'tr'];
+    }
+  }
+
+  ipucuBtn.addEventListener('click', function () {
+    let yeni;
+    do {
+      yeni = Math.floor(Math.random() * gunIpuclari.length);
+    } while (yeni === ipucuNo);
+    ipucuNo = yeni;
+
+    ipucuCiz();
+    ipucuMetin.classList.remove('yeni');
+    void ipucuMetin.offsetWidth;
+    ipucuMetin.classList.add('yeni');
+  });
+
+  window.dilKancalari.push(ipucuCiz);
+  ipucuCiz();
+    // 20) AÇIK / KAPALI ROZETİ
+  const calismaSaati = {
+    1: [9, 19], 2: [9, 19], 3: [9, 19], 4: [9, 19], 5: [9, 19], // Pzt-Cuma
+    6: [10, 18]                                                  // Cumartesi (Pazar kapalı)
+  };
+
+  const gunIsimleri = {
+    tr: ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'],
+    en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+  };
+
+  function istanbulZamani() {
+    const parcalar = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'Europe/Istanbul',
+      weekday: 'short',
+      hour: 'numeric',
+      minute: 'numeric',
+      hour12: false
+    }).formatToParts(new Date());
+
+    const al = function (tip) {
+      return parcalar.find(function (p) { return p.type === tip; }).value;
+    };
+
+    const gunKodlari = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+    return {
+      gun: gunKodlari[al('weekday')],
+      dakika: (Number(al('hour')) % 24) * 60 + Number(al('minute'))
+    };
+  }
+
+  function saatYaz(s) {
+    return String(s).padStart(2, '0') + ':00';
+  }
+
+  function durumMetni() {
+    const en = aktifDil === 'en';
+    const d = en ? 'en' : 'tr';
+    const z = istanbulZamani();
+    const bugun = calismaSaati[z.gun];
+
+    // Şu an açık mı?
+    if (bugun && z.dakika >= bugun[0] * 60 && z.dakika < bugun[1] * 60) {
+      return {
+        acik: true,
+        metin: en
+          ? 'We are open now · until ' + saatYaz(bugun[1])
+          : 'Şu an açığız · bugün ' + saatYaz(bugun[1]) + "'a kadar"
+      };
+    }
+
+    // Kapalıysa bir sonraki açılış zamanını bul
+    for (let i = 0; i < 8; i++) {
+      const g = (z.gun + i) % 7;
+      const saat = calismaSaati[g];
+      if (!saat) continue;
+      if (i === 0 && z.dakika >= saat[0] * 60) continue; // bugün zaten açıldı ve kapandı
+
+      let ne;
+      if (i === 0) ne = en ? 'today' : 'bugün';
+      else if (i === 1) ne = en ? 'tomorrow' : 'yarın';
+      else ne = gunIsimleri[d][g];
+
+      return {
+        acik: false,
+        metin: en
+          ? 'We are closed now · opening ' + ne + ' at ' + saatYaz(saat[0])
+          : 'Şu an kapalıyız · ' + ne + ' ' + saatYaz(saat[0]) + "'da açılıyoruz"
+      };
+    }
+  }
+
+  function rozetCiz() {
+    const durum = durumMetni();
+    document.querySelectorAll('.acik-rozet').forEach(function (r) {
+      r.className = 'acik-rozet ' + (durum.acik ? 'acik' : 'kapali');
+      r.innerHTML = '<span class="durum-nokta"></span><span>' + durum.metin + '</span>';
+    });
+  }
+
+  window.dilKancalari.push(rozetCiz);
+  rozetCiz();
+  setInterval(rozetCiz, 60000);
+</script>
+</body>
+</html>
