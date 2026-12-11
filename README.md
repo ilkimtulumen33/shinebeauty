@@ -4,9 +4,6 @@ HTML, CSS, JavaScript ve PHP ile hazırlanmış tek sayfalık güzellik merkezi 
 
 > Bu site eğitim amaçlı hazırlanmış bir ödev projesidir. Yorumlar, ekip bilgileri, fiyatlar ve iletişim bilgileri örnektir; gerçek bir işletmeyi temsil etmez.
 
-🔗 **Canlı demo:** https://nehirakgl3553-afk.github.io/shinebeauty/
-(Not: GitHub Pages PHP çalıştırmaz, bu yüzden demoda randevu formu çalışmaz. PHP kısmı için aşağıdaki "Nasıl çalıştırılır" bölümüne bakın.)
-
 ## ✨ Özellikler
 
 **Arayüz**
@@ -44,4 +41,3 @@ HTML5 · CSS3 · JavaScript · PHP · Apache (XAMPP)
 3. Tarayıcıda `http://localhost/shinebeauty/index.html` adresini açın.
 4. Randevu formunu doldurun; kayıtlar `randevular.txt` dosyasında tutulur (otomatik oluşur).
 
-## 📁 Dosya yapısı
