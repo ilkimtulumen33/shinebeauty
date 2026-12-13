@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="tr" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="only light">
+    <title>Shine Beauty | Güzellik Merkezi</title>
+    <meta name="description" content="Shine Beauty Güzellik Merkezi: cilt bakımı, vücut bakımı, profesyonel makyaj ve saç tasarım. Online randevu alın.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪷</text></svg>">
+
+    <!-- CSS dosyamız -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="acilis" id="acilis">
+    <div class="acilis-icerik">
+        <span class="acilis-ikon">🪷</span>
+        <span class="acilis-yazi">Shine Beauty</span>
+    </div>
+</div>
+    <div class="kampanya" id="kampanya">
+    🎉 Yeni müşterilere ilk bakımda %20 indirim!
+    <a href="#randevu">Hemen Randevu Al</a>
+    <button type="button" class="kampanya-kapat" id="kampanya-kapat" aria-label="Kapat">✕</button>
+</div>
+
+    <!-- ÜST MENÜ -->
+    <header>
+        <nav class="navbar">
+           <a href="#anasayfa" class="logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 100" role="img" aria-label="Shine Beauty logosu" class="logo-svg">
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#b45db4" stroke-width="3"/>
+  <path d="M50 70 C30 74 18 66 16 56 C28 54 42 60 50 70 Z" fill="#d9a3d9"/>
+  <path d="M50 70 C70 74 82 66 84 56 C72 54 58 60 50 70 Z" fill="#d9a3d9"/>
+  <path d="M50 70 C34 68 26 56 28 44 C40 46 48 56 50 70 Z" fill="#c77bc7"/>
+  <path d="M50 70 C66 68 74 56 72 44 C60 46 52 56 50 70 Z" fill="#c77bc7"/>
+  <path d="M50 30 C60 42 60 60 50 70 C40 60 40 42 50 30 Z" fill="#b45db4"/>
+  <path d="M76 14 Q77 22 85 23 Q77 24 76 32 Q75 24 67 23 Q75 22 76 14 Z" fill="#4b304b"/>
+  <text x="112" y="66" font-family="'Dancing Script', cursive" font-size="48" font-weight="700" fill="#4b304b" textLength="245" lengthAdjust="spacingAndGlyphs">Shine Beauty</text>
+</svg>
+</a>
+
+            <ul class="menu">
+                <li><a href="#anasayfa">Anasayfa</a></li>
+                <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+                <li><a href="#hakkimizda">Hakkımızda</a></li>
+                <li><a href="#sss">SSS</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="#ekip">Ekibimiz</a></li>
+            </ul>
+
+            <a href="#randevu" class="randevu-btn">Randevu Al</a>
+            <button type="button" id="mod-btn" class="mod-btn" aria-label="Koyu modu aç veya kapat">🌙</button>
+            <div class="dil-secici" role="group" aria-label="Dil seçimi">
+    <button type="button" class="dil-btn aktif" data-dil="tr">TR</button>
+    <button type="button" class="dil-btn" data-dil="en">ENG</button>
+</div>
+            <button type="button" id="hamburger" class="hamburger" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+    <span></span><span></span><span></span>
+</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- KARŞILAMA ALANI -->
+        <section id="anasayfa" class="hero">
+
+            <div class="hero-yazi">
+    
+    <span class="acik-rozet" data-dinamik></span>
+    <h1>Güzelliğinizi ve Zarafetinizi Keşfedin</h1>
+
+    <p>
+        Profesyonel dokunuşlar ve lüks bakım deneyimi ile
+        kendinizi yeniden tanıyın.
+    </p>
+
+    <p class="hero-alt-yazi">
+        Cilt bakımından makyaja, vücut bakımından saç tasarıma kadar
+        ihtiyacınız olan her şeyi tek çatı altında, size özel
+        hazırlanan uygulamalarla sunuyoruz.
+    </p>
+
+    <ul class="hero-ozellikler">
+        <li>✔ Uzman ekip</li>
+        <li>✔ Kişiye özel bakım</li>
+        <li>✔ Hijyenik ortam</li>
+    </ul>
+
+    <div class="hero-butonlar">
+        <a href="#randevu" class="buton">Randevu Al</a>
+        <a href="#hizmetler" class="buton buton-acik">Hizmetlerimiz</a>
+    </div>
+</div>
+
+         <figure class="hero-gorsel">
+    <img src="./images/guzellik.webp" alt="Profesyonel cilt bakımı uygulaması">
+</figure>
+
+        </section>
+<!-- NEDEN BİZ -->
+<section id="neden-biz" class="neden">
+    <h2>Neden Shine Beauty?</h2>
+
+    <div class="neden-kartlari">
+        <article class="ozellik">
+            <span class="ozellik-ikon">✨</span>
+            <h3>Uzman Ekip</h3>
+            <p>Alanında deneyimli ve eğitimli uzmanlarla çalışıyoruz.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">🧼</span>
+            <h3>Hijyenik Ortam</h3>
+            <p>Her uygulamada tek kullanımlık ve sterilize ürünler kullanılır.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">💆</span>
+            <h3>Kişiye Özel Bakım</h3>
+            <p>Cilt ve ihtiyaç analizine göre size özel uygulama planlanır.</p>
+        </article>
+
+        <article class="ozellik">
+            <span class="ozellik-ikon">💜</span>
+            <h3>500+ Mutlu Müşteri</h3>
+            <p>5 yılı aşkın deneyimle memnuniyeti ön planda tutuyoruz.</p>
+        </article>
+    </div>
+</section>
+        <!-- HİZMETLERİMİZ -->
+        <section id="hizmetler" class="hizmetler">
+
+            <h2>Özel Bakım Hizmetlerimiz</h2>
+
+            <div class="filtreler">
+                <button type="button" data-filtre="hepsi">Tümü</button>
+                <button type="button" data-filtre="cilt">Cilt Bakım</button>
+                <button type="button" data-filtre="vucut">Vücut Bakım</button>
+                <button type="button" data-filtre="makyaj">Makyaj</button>
+                <button type="button" data-filtre="sac">Saç Tasarım</button> 
+            </div>
+
+            <div class="hizmet-kartlari">
+
+                <article class="kart" data-grup="cilt">
+                    <span class="kart-ikon">🧖‍♀️</span>
+    <h3>Cilt Bakımı</h3>
+    <p>Cildinize özel profesyonel bakım uygulamaları.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 60 dakika</p>
+        <p>Uzman ekibimiz önce cilt tipinizi analiz eder. Ardından temizleme, peeling, maske ve nemlendirme adımlarıyla cildinize uygun bir bakım uygular.</p>
+        <p><strong>Kimler için uygun:</strong> Kuru, yağlı, karma ve hassas cilt tipleri.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+          <ul class="fiyat-listesi">
+    <li><span>Klasik Cilt Bakımı</span><span>800 ₺</span></li>
+    <li><span>Hydrafacial</span><span>1.500 ₺</span></li>
+    <li><span>Leke Bakımı</span><span>1.200 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="vucut">
+    <span class="kart-ikon">💆‍♀️</span>
+    <h3>Vücut Bakımı</h3>
+    <p>Yenilenmek ve kendinizi iyi hissetmek için özel bakımlar.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 45-90 dakika</p>
+        <p>Vücut peelingi, masaj ve nemlendirici bakım adımlarını içerir. Hem rahatlamanıza hem de cildinizin yenilenmesine yardımcı olur.</p>
+        <p><strong>Kimler için uygun:</strong> Yorgunluktan kurtulmak ve cildini yenilemek isteyen herkes.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+         <ul class="fiyat-listesi">
+    <li><span>Rahatlatıcı Masaj (45 dk)</span><span>900 ₺</span></li>
+    <li><span>Vücut Peelingi</span><span>700 ₺</span></li>
+    <li><span>Bölgesel İnceltme</span><span>1.000 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="makyaj">
+    <span class="kart-ikon">💄</span>
+    <h3>Profesyonel Makyaj</h3>
+    <p>Özel günleriniz için profesyonel makyaj hizmeti.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 60 dakika</p>
+        <p>Düğün, nişan, mezuniyet ve davet gibi özel günler için yüz hatlarınıza ve kıyafetinize uygun makyaj yapılır.</p>
+        <p><strong>İpucu:</strong> Özel günlerde en az 1 hafta önceden randevu almanızı öneririz.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+        <ul class="fiyat-listesi">
+    <li><span>Günlük Makyaj</span><span>600 ₺</span></li>
+    <li><span>Gelin Makyajı</span><span>2.500 ₺</span></li>
+    <li><span>Nişan / Davet Makyajı</span><span>1.200 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+<article class="kart" data-grup="sac">
+    <span class="kart-ikon">💇‍♀️</span>
+    <h3>Saç Tasarım</h3>
+    <p>Tarzınıza uygun profesyonel saç şekillendirme hizmeti.</p>
+    <a href="#" class="detay-btn">Detaylı Bilgi →</a>
+    <div class="detay" hidden>
+        <p><strong>Süre:</strong> Yaklaşık 45-120 dakika</p>
+        <p>Saç kesimi, fön, topuz ve özel gün saç tasarımları sunulur. Yüz şeklinize ve tarzınıza uygun model birlikte seçilir.</p>
+        <p><strong>Kimler için uygun:</strong> Saçına yeni bir görünüm vermek isteyen herkes.</p>
+        <a href="#randevu" class="detay-randevu">Randevu Al</a>
+         <ul class="fiyat-listesi">
+    <li><span>Fön</span><span>400 ₺</span></li>
+    <li><span>Saç Kesimi</span><span>500 ₺</span></li>
+    <li><span>Topuz / Özel Gün Saçı</span><span>1.000 ₺</span></li>
+</ul>
+    </div>
+</article>
+
+            </div>
+        </section>
+
+        <!-- HAKKIMIZDA -->
+        <section id="hakkimizda" class="hakkimizda">
+
+            <div class="hakkimizda-yazi">
+                <h2>Hakkımızda</h2>
+
+                <p>
+                    Shine Beauty, güzellik ve bakım alanında profesyonel
+                    hizmetler sunarak kendinizi özel ve iyi hissetmenizi
+                    amaçlayan bir güzellik merkezidir.
+                </p>
+
+                <p>
+                    Güzelliğinizi ön plana çıkarmak için kaliteli ve
+                    profesyonel hizmet sunuyoruz.
+                </p>
+
+                <a href="#iletisim" class="buton">Daha Fazla Bilgi</a>
+            </div>
+
+        </section>
+        <!-- FİYAT HESAPLAYICI -->
+<section id="hesaplayici" class="hesaplayici">
+    <h2>Fiyat Hesaplayıcı</h2>
+    <p class="bolum-aciklama">İstediğiniz hizmetleri seçin, toplam tutarı anında görün. 2 hizmette %10, 3 ve üzeri hizmette %15 paket indirimi!</p>
+
+    <div class="hes-kutu">
+        <div class="hes-listeler">
+            <div class="hes-grup">
+                <h3>Cilt Bakımı</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="800"><span>Klasik Cilt Bakımı</span><b>800 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1500"><span>Hydrafacial</span><b>1.500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1200"><span>Leke Bakımı</span><b>1.200 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Vücut Bakımı</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="900"><span>Rahatlatıcı Masaj (45 dk)</span><b>900 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="700"><span>Vücut Peelingi</span><b>700 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1000"><span>Bölgesel İnceltme</span><b>1.000 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Profesyonel Makyaj</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="600"><span>Günlük Makyaj</span><b>600 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="2500"><span>Gelin Makyajı</span><b>2.500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1200"><span>Nişan / Davet Makyajı</span><b>1.200 ₺</b></label>
+            </div>
+            <div class="hes-grup">
+                <h3>Saç Tasarım</h3>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="400"><span>Fön</span><b>400 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="500"><span>Saç Kesimi</span><b>500 ₺</b></label>
+                <label class="hes-oge"><input type="checkbox" data-fiyat="1000"><span>Topuz / Özel Gün Saçı</span><b>1.000 ₺</b></label>
+            </div>
+        </div>
+
+        <div class="hes-ozet" id="hes-ozet" data-dinamik></div>
+    </div>
+</section>
+
+<!-- CİLT TİPİ TESTİ -->
+<section id="test" class="test">
+    <h2>Cilt Tipini Keşfet</h2>
+    <p class="bolum-aciklama">Birkaç soruyu yanıtlayın, size uygun bakımı önerelim.</p>
+
+    <div class="test-kutu">
+        <div class="test-ilerleme"><div id="test-cubuk"></div></div>
+        <div id="test-icerik" data-dinamik></div>
+    </div>
+</section>
+
+                <!-- MÜŞTERİ YORUMLARI -->
+        <section id="yorumlar" class="yorumlar">
+
+            <h2>Müşterilerimiz Ne Diyor?</h2>
+
+           <div class="yorum-slider">
+    <button type="button" class="slider-ok sol" id="yorum-geri" aria-label="Önceki yorum">‹</button>
+
+    <div class="yorum-kartlari" id="yorum-kartlari">
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Cilt bakımından çok memnun kaldım. Ekip hem ilgili hem de çok profesyonel. Kesinlikle tekrar geleceğim.</p>
+            <span class="yorum-isim">Ayşe K.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Düğünüm için makyaj yaptırdım, tam istediğim gibi oldu. Gün boyu hiç bozulmadı.</p>
+            <span class="yorum-isim">Elif D.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 4 yıldız">★★★★☆</div>
+            <p>Ortam çok temiz ve rahat. Vücut bakımından sonra kendimi çok yenilenmiş hissettim.</p>
+            <span class="yorum-isim">Zeynep A.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Saç tasarımı harikaydı, tam hayal ettiğim modeli yaptılar. Çok memnun kaldım.</p>
+            <span class="yorum-isim">Merve S.</span>
+        </article>
+
+        <article class="yorum">
+            <div class="yildizlar" aria-label="5 üzerinden 5 yıldız">★★★★★</div>
+            <p>Randevu almak çok kolay, ekip güler yüzlü ve işini titizlikle yapıyor.</p>
+            <span class="yorum-isim">Selin T.</span>
+        </article>
+
+    </div>
+
+    <button type="button" class="slider-ok sag" id="yorum-ileri" aria-label="Sonraki yorum">›</button>
+</div>
+        </section>
+        <!-- EKİBİMİZ -->
+<section id="ekip" class="ekip">
+    <h2>Uzman Ekibimiz</h2>
+
+    <div class="ekip-kartlari">
+        <article class="uzman">
+            <div class="uzman-avatar">AK</div>
+            <h3>Ayşe Kaya</h3>
+            <p class="uzman-unvan">Cilt Bakım Uzmanı</p>
+            <p>8 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">EY</div>
+            <h3>Elif Yıldız</h3>
+            <p class="uzman-unvan">Makyaj Sanatçısı</p>
+            <p>6 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">MD</div>
+            <h3>Mert Demir</h3>
+            <p class="uzman-unvan">Saç Tasarım Uzmanı</p>
+            <p>10 yıllık deneyim</p>
+        </article>
+
+        <article class="uzman">
+            <div class="uzman-avatar">ZA</div>
+            <h3>Zeynep Aksoy</h3>
+            <p class="uzman-unvan">Vücut Bakım Terapisti</p>
+            <p>5 yıllık deneyim</p>
+        </article>
+    </div>
+</section>
+
+<!-- BAKIM İPUÇLARI -->
+<section id="ipuclari" class="ipuclari">
+    <h2>Bakım İpuçları</h2>
+
+    <div class="ipucu-kartlari">
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">🧴</span>
+            <h3>Cilt Bakımında 5 Altın Kural</h3>
+            <p>Sağlıklı bir cilt için günlük alışkanlıklar, bakımlar kadar önemlidir.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Yüzünüzü sabah ve akşam nazikçe temizleyin.</li>
+                    <li>Cilt tipinize uygun nemlendirici kullanın.</li>
+                    <li>Her gün güneş kremi sürün.</li>
+                    <li>Bol su için ve düzenli uyuyun.</li>
+                    <li>Makyajla yatmayın.</li>
+                </ol>
+            </details>
+        </article>
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">💄</span>
+            <h3>Gelin Makyajı İçin 4 Hazırlık</h3>
+            <p>Özel gününüzde kusursuz görünmek için önceden yapabileceğiniz şeyler.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Düğünden önce deneme makyajı yaptırın.</li>
+                    <li>Son bir hafta yeni ürün denemeyin.</li>
+                    <li>Bir gün önce cildinizi nemlendirin.</li>
+                    <li>Önceki gece iyi uyumaya özen gösterin.</li>
+                </ol>
+            </details>
+        </article>
+
+        <article class="ipucu">
+            <span class="ipucu-ikon">💇‍♀️</span>
+            <h3>Saç Bakımında 4 Yaygın Hata</h3>
+            <p>Saçınızın yıpranmasına sebep olan alışkanlıklardan uzak durun.</p>
+            <details>
+                <summary>Devamını Oku</summary>
+                <ol>
+                    <li>Saçı çok sıcak suyla yıkamak.</li>
+                    <li>Isıtıcı aletleri koruyucu sürmeden kullanmak.</li>
+                    <li>Islak saçı sert taramak.</li>
+                    <li>Uçları uzun süre kestirmemek.</li>
+                </ol>
+            </details>
+        </article>
+
+    </div>
+        <div class="gunun-ipucu">
+        <h3>✨ Günün Güzellik İpucu</h3>
+        <p class="gunun-ipucu-metin" id="ipucu-metin" data-dinamik></p>
+        <button type="button" class="buton" id="ipucu-btn">Yeni İpucu Göster</button>
+    </div>
+</section>
+
+        <!-- SIK SORULAN SORULAR -->
+        <section id="sss" class="sss">
+
+            <h2>Sık Sorulan Sorular</h2>
+
+            <div class="soru-listesi">
+
+                <article class="soru">
+                    <details>
+                        <summary>Hangi cilt tiplerine uygun bakımlar yapıyorsunuz?</summary>
+                        <p>Farklı cilt tiplerine uygun profesyonel bakım uygulamalarımız bulunmaktadır.</p>
+                    </details>
+                </article>
+
+                <article class="soru">
+                    <details>
+                        <summary>Randevu almadan hizmet alabilir miyim?</summary>
+                        <p>Daha iyi hizmet verebilmek için önceden randevu almanızı öneriyoruz.</p>
+                    </details>
+                </article>
+
+                <article class="soru">
+                    <details>
+                        <summary>Uygulamalarınız her cilt tipine uygun mudur?</summary>
+                        <p>Uygulamalar cilt ihtiyaçlarına göre belirlenmektedir.</p>
+                    </details>
+                </article>
+
+            </div>
+        </section>
+
+                <!-- RANDEVU FORMU -->
+        <section id="randevu" class="randevu">
+
+            <h2>Online Randevu Formu</h2>
+
+            <form action="islem.php" method="post" novalidate>
+
+                <label for="ad">Adınız Soyadınız</label>
+                <input type="text" id="ad" name="ad" placeholder="Adınız Soyadınız" required>
+
+                <label for="telefon">Telefon Numaranız</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="Telefon Numaranız" required>
+
+                <label for="email">E-posta Adresiniz</label>
+                <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" required>
+
+                <label for="hizmet">Hizmet Seçin</label>
+                <select id="hizmet" name="hizmet" required>
+                    <option value="">Hizmet Seçin</option>
+<option value="Cilt Bakımı">Cilt Bakımı</option>
+<option value="Vücut Bakımı">Vücut Bakımı</option>
+<option value="Profesyonel Makyaj">Profesyonel Makyaj</option>
+<option value="Saç Tasarım">Saç Tasarım</option>
+                </select>
+
+                <label for="gun">Tarih Seçin</label>
+<input type="date" id="gun" required>
+
+<label for="saat">Saat Seçin</label>
+<select id="saat" required disabled>
+    <option value="">Önce tarih seçin</option>
+</select>
+
+<input type="hidden" id="tarih" name="tarih">
+                <button type="submit">Randevu Oluştur</button>
+             
+
+            </form>
+        </section>
+
+        <!-- İLETİŞİM -->
+<section id="iletisim" class="iletisim">
+
+    <h2>İletişim</h2>
+
+    <div class="iletisim-kutu">
+
+        <div class="iletisim-bilgi">
+            <address>
+    Shine Beauty Güzellik Merkezi<br>
+    E-posta: <a href="mailto:info@shinebeauty.com">info@shinebeauty.com</a><br>
+    Telefon: <a href="tel:+905054688964">0505 468 89 64</a>
+</address>
+            <span class="acik-rozet" data-dinamik></span>
+            <h3>Çalışma Saatleri</h3>
+            <table class="saat-tablosu">
+                <tr><td>Pazartesi - Cuma</td><td>09:00 - 19:00</td></tr>
+                <tr><td>Cumartesi</td><td>10:00 - 18:00</td></tr>
+                <tr><td>Pazar</td><td>Kapalı</td></tr>
+            </table>
+        </div>
+
+        <div class="harita">
+            <iframe
+                src="https://maps.google.com/maps?q=Taksim+Meydani+Istanbul&output=embed"
+                title="Shine Beauty konum haritası"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+    </main>
+
+    <!-- ALT BİLGİ -->
+    <footer class="footer">
+
+        <p>© 2026 Shine Beauty. Tüm hakları saklıdır.</p>
+        <p class="egitim-not">Bu site eğitim amaçlı hazırlanmış bir ödev projesidir. Yorumlar, ekip bilgileri, fiyatlar ve iletişim bilgileri örnektir; gerçek bir işletmeyi temsil etmez.</p>
+
+        <div class="footer-linkler">
+            <a href="#hizmetler">Hizmetlerimiz</a>
+            <a href="#sss">SSS</a>
+            <a href="#iletisim">İletişim</a>
+        </div>
+<div class="sosyal">
+    <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    </a>
+    <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="#" aria-label="TikTok">
+        <svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+    </a>
+</div>
+    </footer>
+    <div class="cerez" id="cerez" role="dialog" aria-live="polite">
+    <p>🍪 Bu site, deneyiminizi iyileştirmek için çerez kullanır.</p>
+    <div class="cerez-butonlar">
+        <button type="button" id="cerez-kabul">Kabul Et</button>
+        <button type="button" id="cerez-red">Reddet</button>
+    </div>
+</div>
+<a href="https://wa.me/905054688964?text=Merhaba%2C%20randevu%20almak%20istiyorum." class="whatsapp-btn" target="_blank" rel="noopener" aria-label="WhatsApp ile yaz">
+    💬 <span class="wp-yazi">WhatsApp</span>
+</a>
+
+<button type="button" id="yukari-btn" class="yukari-btn" aria-label="Sayfanın başına dön">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
