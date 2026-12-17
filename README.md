@@ -10,6 +10,8 @@ HTML, CSS, JavaScript ve PHP ile hazırlanmış tek sayfalık güzellik merkezi 
 
 🎨 **Figma wireframe (masaüstü + mobil):** [Figma tasarımını görüntüle](https://www.figma.com/design/3eEsV8nHWwJi7YrEg08Pni/Shine-Beauty-Wireframe)
 
+- randevular.txt: Randevular islem.php tarafından bu dosyaya kaydedilir (log). Kişisel veri içerdiği için GitHub'a yüklenmez.
+
 ## 🎯 Projenin amacı
 Bir güzellik merkezi için, kullanıcı deneyimi planlaması (Figma), semantik HTML5, duyarlı (responsive) CSS, JavaScript ile istemci tarafı etkileşim, PHP ile sunucu tarafı veri işleme ve Git/GitHub ile versiyon kontrolü becerilerini gerçekçi bir web projesinde birleştirmek.
 
